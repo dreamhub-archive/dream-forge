@@ -1,0 +1,50 @@
+E/light
+	var/on=0
+	var/intensity=7
+	var/increment=1
+	wornon=list("ritem")
+	sec_clr=null
+	Equip(mob/M)
+		if(M.tmpmisc["swimming"]){return 0}
+		icon_state="[icon_state]on"
+		if(..()&&loc)
+			LightCircle(loc,intensity,increment,M.GetFloor(),sec_clr)
+			M.lastlight=M.GetFloor()
+			on=1
+			return 1
+		else
+			icon_state=initial(icon_state)
+	Unequip(mob/M)
+		if(..()&&loc)
+			//if(usr.tmpmisc["swimming"]){layer+=2.1}
+			icon_state=initial(icon_state)
+			if(!M.tmpmisc["swimming"])
+				DarkCircle(loc,intensity,increment,M.lastlight,sec_clr)
+			on=0
+			return 1
+			//if(usr.tmpmisc["swimming"]){layer+=2.1}
+	torch
+		icon='torch.dmi'
+		icon_state="torch"
+		intensity=8
+		increment=1
+		//pri_clr="yellow"
+		//sec_clr="yellow"
+	lantern
+		icon='lantern.dmi'
+		icon_state="lantern"
+		intensity=7
+		increment=2
+	paper_lantern
+		icon='paperlantern.dmi'
+		icon_state="lantern"
+		pri_clr="white"
+		blue_paper_lantern
+			pri_clr="blue"
+			sec_clr="blue"
+		red_paper_lantern
+			pri_clr="red"
+			sec_clr="red"
+		green_paper_lantern
+			pri_clr="green"
+			sec_clr="green"

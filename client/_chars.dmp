@@ -1,0 +1,5 @@
+"a" = (/map/generator{interior = 1; name = "characters"},/turf,/area)
+
+(1,1,1) = {"
+a
+"}

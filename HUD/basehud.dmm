@@ -1,0 +1,25 @@
+"a" = (/turf,/area)
+"b" = (/HUD/base/top,/turf,/area)
+"c" = (/HUD/base/bottom,/HUD/base/cursor/Interaction,/map/generator{icon_state = "generator"; name = "HUD"},/turf,/area)
+"d" = (/HUD/base/cursor/Combat,/turf,/area)
+"e" = (/HUD/base/cursor/Information,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaa
+baaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+cdeaaaaaaaaaaaaaa
+"}

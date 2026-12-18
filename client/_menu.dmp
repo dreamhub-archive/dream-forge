@@ -1,0 +1,25 @@
+"a" = (/turf,/area)
+"b" = (/HUD/creation/New_Character,/turf,/area)
+"c" = (/HUD/creation/Load_Character,/turf,/area)
+"d" = (/HUD/creation/Delete_Character,/turf,/area)
+"e" = (/map/generator{name = "menu"; layer = 5; interior = 1},/obj/background/creation,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+baaaaaaacaaadaaaa
+eaaaaaaaaaaaaaaaa
+"}
